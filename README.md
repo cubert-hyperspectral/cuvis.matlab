@@ -1,4 +1,7 @@
-![image](https://raw.githubusercontent.com/cubert-hyperspectral/cuvis.sdk/main/branding/logo/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cubert-hyperspectral/cuvis.sdk/main/branding/logo/banner_dark.png">
+  <img alt="Cubert banner" src="https://raw.githubusercontent.com/cubert-hyperspectral/cuvis.sdk/main/branding/logo/banner.png">
+</picture>
 
 
 >**WARNING**\
@@ -10,7 +13,7 @@
 
 # cuvis.matlab
 
-cuvis.matlab is the MATLAB wrapper for the Cuvis SDK written in C ([available here](https://github.com/cubert-hyperspectral/cuvis.sdk)).
+`cuvis.matlab` is the MATLAB wrapper for the CUVIS.SDK written in C ([available here](https://github.com/cubert-hyperspectral/cuvis.sdk)).
 
 - **Website:** https://www.cubert-hyperspectral.com/
 - **Source code:** https://github.com/cubert-hyperspectral/
